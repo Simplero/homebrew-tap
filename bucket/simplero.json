@@ -1,19 +1,19 @@
 {
-    "version": "0.2.0",
+    "version": "0.3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Simplero/homebrew-tap/releases/download/v0.2.0/simplero_0.2.0_windows_amd64.zip",
+            "url": "https://github.com/Simplero/homebrew-tap/releases/download/v0.3.0/simplero_0.3.0_windows_amd64.zip",
             "bin": [
                 "simplero.exe"
             ],
-            "hash": "b56246b8e131069e06f3cf84971bc50574318bd8c80f5fca02b7d052cd784de6"
+            "hash": "0dbd8ad9cca56a831ab65878c7c8b358e0247629aba44a02c09e0cdbb676c347"
         },
         "arm64": {
-            "url": "https://github.com/Simplero/homebrew-tap/releases/download/v0.2.0/simplero_0.2.0_windows_arm64.zip",
+            "url": "https://github.com/Simplero/homebrew-tap/releases/download/v0.3.0/simplero_0.3.0_windows_arm64.zip",
             "bin": [
                 "simplero.exe"
             ],
-            "hash": "6f0b266000c25e6c20154068a5d40f10d722129d4f0b0123211485c006a47ba2"
+            "hash": "018acc85e2bcfce16711afb0b6e496fe652a7c5621e3c0a811bc07b3c6d11a43"
         }
     },
     "homepage": "https://github.com/Simplero/homebrew-tap",
